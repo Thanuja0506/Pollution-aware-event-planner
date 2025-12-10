@@ -1,0 +1,21 @@
+pollution-aware-event-planner/
+├─ package.json
+├─ vite.config.js
+├─ index.html
+├─ README.md
+├─ .env.example
+├─ firebase.json
+├─ src/
+│  ├─ main.jsx
+│  ├─ App.jsx
+│  ├─ styles.css
+│  ├─ firebase/
+│  │  ├─ config.js
+│  │  └─ events.js
+│  ├─ components/
+│  │  ├─ Login.jsx
+│  │  ├─ EventForm.jsx
+│  │  └─ EventList.jsx
+│  └─ services/
+│     ├─ api.js
+│     └─ risk.js
